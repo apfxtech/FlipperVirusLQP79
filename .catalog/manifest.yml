@@ -1,0 +1,14 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/apfxtech/FlipperVirusLQP79.git
+    commit_sha: 30411036699568ed8e89239811d781bed7fbd779
+
+short_description: Top-down zombie survival shooter ported to Flipper Zero.
+description: "@.catalog/APPSTORE.md"
+changelog: "@.catalog/CHANGELOG.md"
+screenshots:
+  - ".catalog/screenshots/1.png"
+  - ".catalog/screenshots/2.png"
+  - ".catalog/screenshots/3.png"
+  - ".catalog/screenshots/4.png"

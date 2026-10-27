@@ -1,7 +1,6 @@
 #ifndef GAME_H
 #define GAME_H
 
-#include "../lib/Arduino.h"
 #include "globals.h"
 #include "level.h"
 #include "enemies.h"
@@ -11,7 +10,7 @@
 
 extern int level;
 extern int displayLevel;
-extern byte gameID;
+extern uint8_t gameID;
 
 // methods prototypes ////////////////////////////////////////////////////////
 
@@ -25,5 +24,6 @@ void checkPause();
 void stateGameNew();
 void stateGameContinue();
 void stateGameMayhem();
+void runGameState();
 
 #endif

@@ -6,10 +6,9 @@
 
 // globals ///////////////////////////////////////////////////////////////////
 
-extern byte menuSelection;
+extern uint8_t menuSelection;
 extern int level;
 extern int displayLevel;
-
 
 // method prototypes /////////////////////////////////////////////////////////
 
@@ -19,6 +18,5 @@ void stateMenuHelp();
 void stateMenuPlay();
 void stateMenuInfo();
 void stateMenuSoundfx();
-
 
 #endif
