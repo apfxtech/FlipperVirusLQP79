@@ -1,7 +1,3 @@
-<p align="center">
-  <img src=".catalog/screenshots/1.png" width="70%"/>
-</p>
-
 A top-down zombie shooter for the Flipper Zero. Every level is a walled map four
 screens wide and four screens high, and the zombies in it never stop coming.
 Find the survivors hiding somewhere on the map and walk into them to rescue
