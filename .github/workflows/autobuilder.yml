@@ -26,8 +26,10 @@ jobs:
 
       - name: Read FAP version
         id: fap-version
-        shell: python3
+        shell: bash
         run: |
+          set -euo pipefail
+          python3 - <<'EOF'
           import ast
           import os
           from pathlib import Path
@@ -53,6 +55,7 @@ jobs:
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
               out.write(f"version={version}\n")
               out.write(f"tag={tag}\n")
+          EOF
 
       - name: Check existing release and tag
         env:
